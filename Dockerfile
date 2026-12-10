@@ -1,4 +1,4 @@
-FROM ghcr.io/actions/actions-runner:2.338.2
+FROM ghcr.io/actions/actions-runner:2.339.0
 
 # Install build essentials
 RUN sudo apt-get update && \
