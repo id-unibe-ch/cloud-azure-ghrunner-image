@@ -1,0 +1,16 @@
+# yaml-language-server: $schema=https://devenv.sh/devenv.schema.json
+
+nixpkgs:
+  permitted_insecure_packages:
+    - python3.14-ecdsa-0.19.2
+
+inputs:
+  nixpkgs:
+    url: github:cachix/devenv-nixpkgs/rolling
+
+  nixpkgs-multiverse:
+    url: github:fzakaria/nixpkgs-multiverse
+
+  git-hooks:
+    url: github:cachix/git-hooks.nix
+
