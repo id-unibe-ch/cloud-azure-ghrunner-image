@@ -1,5 +1,5 @@
 #checkov:skip=CKV_DOCKER_2: Healthcheck not necessary for this container
-FROM ghcr.io/actions/actions-runner:2.339.0
+FROM ghcr.io/actions/actions-runner:2.339.1
 
 USER root
 
